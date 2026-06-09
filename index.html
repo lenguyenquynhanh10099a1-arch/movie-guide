@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide for Martin: How to find the Cinema</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #e50914; /* Cinema Red */
+            --secondary-color: #221f1f; /* Dark Mode Background */
+            --text-color: #ffffff;
+            --card-bg: #2f2b2b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1000') no-repeat center center/cover;
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 4px solid var(--primary-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #cccccc;
+        }
+
+        header span {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        /* Container */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Welcome Message */
+        .welcome-note {
+            background-color: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary-color);
+            margin-bottom: 40px;
+        }
+
+        /* Timeline/Steps Navigation */
+        .step-container {
+            position: relative;
+            margin-bottom: 30px;
+            background: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .step-container:hover {
+            transform: translateY(-5px);
+        }
+
+        .step-header {
+            background-color: #3e3838;
+            padding: 15px 20px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .step-number {
+            background-color: var(--primary-color);
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .step-content {
+            padding: 20px;
+        }
+
+        .step-content p {
+            margin-bottom: 15px;
+            color: #e0e0e0;
+        }
+
+        /* Visuals (Images/Maps) */
+        .step-image {
+            width: 100%;
+            max-height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-top: 10px;
+            border: 2px solid #444;
+        }
+
+        .map-responsive {
+            overflow: hidden;
+            padding-bottom: 56.25%;
+            position: relative;
+            height: 0;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .map-responsive iframe {
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            border: 0;
+        }
+
+        /* Useful Tips Section */
+        .tips-section {
+            background: linear-gradient(145deg, #2b2727, #1a1818);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 40px;
+        }
+
+        .tips-section h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tips-list {
+            list-style: none;
+        }
+
+        .tips-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: start;
+            gap: 10px;
+        }
+
+        .tips-list i {
+            color: #2ed573;
+            margin-top: 5px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 5px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hey Martin! 🎬</h1>
+        <p>Your Ultimate Guide to finding the nearest <span>Cinema</span></p>
+    </header>
+
+    <div class="container">
+        
+        <div class="welcome-note">
+            <p><strong>Hi Martin,</strong> welcome to the city! If you're craving some popcorn and a good movie blockbusters, here is a step-by-step navigation route specially made for you to find the local cinema easily. Follow the steps below!</p>
+        </div>
+
+        <div class="step-container">
+            <div class="step-header">
+                <div class="step-number">1</div>
+                <h2>Start Your Journey</h2>
+            </div>
+            <div class="step-content">
+                <p><i class="fa-solid fa-location-dot" style="color: var(--primary-color);"></i> Open your Google Maps app or look around your current location. Turn right when leaving your apartment block and head straight down the main avenue.</p>
+                <img class="step-image" src="https://images.unsplash.com/photo-1541535650810-10d26f5c2a46?q=80&w=1000" alt="Starting point avenue">
+            </div>
+        </div>
+
+        <div class="step-container">
+            <div class="step-header">
+                <div class="step-number">2</div>
+                <h2>The Famous Intersection Landmark</h2>
+            </div>
+            <div class="step-content">
+                <p><i class="fa-solid fa-compass" style="color: #ffa502;"></i> Walk for about 500 meters until you see the big <strong>Central Shopping Mall</strong> or a prominent local statue on your left. This means you are on the right track!</p>
+                <img class="step-image" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?q=80&w=1000" alt="Landmark Intersection">
+            </div>
+        </div>
+
+        <div class="step-container">
+            <div class="step-header">
+                <div class="step-number">3</div>
+                <h2>Arrive at the Mall / Cinema Building</h2>
+            </div>
+            <div class="step-content">
+                <p><i class="fa-solid fa-film" style="color: #2ed573;"></i> Enter the main entrance of the mall. Take the escalator or elevator straight up to the <strong>4th Floor</strong>. You will see the glowing neon signs of the Cinema right next to the food court!</p>
+                <img class="step-image" src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?q=80&w=1000" alt="Cinema Entrance">
+            </div>
+        </div>
+
+        <div class="step-container">
+            <div class="step-header">
+                <div class="step-number">4</div>
+                <h2>Interactive Map Directions</h2>
+            </div>
+            <div class="step-content">
+                <p>Use this live map to track your real-time walking or driving location:</p>
+                <div class="map-responsive">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.4241674402375!2d106.69837507570313!3d10.778799759149405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f46bbff79ab%3A0x1d75c94294a61327!2sSaigon%20Centre!5e0!3m2!1sen!2svn!4v1700000000000!5m2!1sen!2svn" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="tips-section">
+            <h3><i class="fa-solid fa-lightbulb"></i> Handy Tips for Martin</h3>
+            <ul class="tips-list">
+                <li><i class="fa-solid fa-circle-check"></i> <strong>Ticket booking:</strong> You can book online via their app to save time, or buy directly at the ticket kiosks.</li>
+                <li><i class="fa-solid fa-circle-check"></i> <strong>Subtitles:</strong> Look for movies with **"Sub EN"** or **"Original Audio"** tags if you prefer English voiceovers/subtitles.</li>
+                <li><i class="fa-solid fa-circle-check"></i> <strong>Snacks:</strong> Don't miss out on trying the local Caramel or Cheese popcorn!</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Made with ❤️ to help Martin find his way. Have a great movie night!</p>
+    </footer>
+
+</body>
+</html>
